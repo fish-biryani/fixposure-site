@@ -61,6 +61,9 @@
 
 <h2 id="v1-0-1">バージョン 1.0.1</h2>
 <ul>
+  <li>設定に「固定したシャッター・ISOで撮る」を足しました(初期値はON)。ONでは、シャッター時間かISOを固定しているとき、固定した値をそのまま写真に使います。その代わり、複数枚の合成による画質の向上と手ぶれ補正は使わず、48MPを選んでいても12MPで保存されます。OFFでは画質を優先し、同じ明るさになる別のシャッター時間・ISOで撮ることがあります</li>
+  <li>シャッターとISOのダイヤルが、標準の値(1/60、1/50、ISO 160 など)で止まるようにしました</li>
+  <li>解像度の選択肢から24MPを外し、12MPと48MPにしました。24MPを選んでいた場合は12MPになります(これまでも24MPを選んだ写真は12MPで保存されていました)</li>
   <li>シャッターかISOを固定したときに、露出補正が二重に効いていた問題を直しました</li>
   <li>擬似ボケのポートレート中は、シャッター・ISO・ホワイトバランスの固定をオートとして扱います。カメラ、書き出し、保存する撮影プロファイル・位置プリセット、写真の記録、AIおすすめ設定で、この扱いがそろうようにしました</li>
   <li>録画中は、前面/背面カメラとレンズを切り替えられないようにしました</li>
@@ -130,6 +133,9 @@
 
 <h2 id="v1-0-1-en">Version 1.0.1</h2>
 <ul>
+  <li>Added the setting "Shoot with locked shutter and ISO" (on by default). When on and the shutter speed or ISO is locked, the photo is taken with the locked values. In exchange, multi-frame processing for better image quality and image stabilization are not used, and the photo is saved at 12MP even if 48MP is selected. When off, image quality is prioritized and the photo may be taken with a different shutter speed and ISO that give the same brightness</li>
+  <li>The shutter and ISO dials now stop at the standard values (1/60, 1/50, ISO 160 and so on)</li>
+  <li>Removed 24MP from the resolution choices, leaving 12MP and 48MP. If you had selected 24MP, 12MP is used (photos taken with 24MP selected were already saved at 12MP)</li>
   <li>Fixed exposure compensation being applied twice when shutter speed or ISO was locked</li>
   <li>In simulated portrait, shutter speed, ISO and white balance locks are treated as Auto. This is now consistent across the camera, export, saved capture profiles and location presets, the photo's metadata, and AI suggestions</li>
   <li>Front/back camera and lens switching are disabled while recording</li>
