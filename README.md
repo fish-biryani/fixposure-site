@@ -6,6 +6,7 @@ iOSマニュアルカメラアプリ「PresetCam」のサポート・プライ�
 
 - **サポート / Support**: https://fish-biryani.github.io/fixposure-site/
 - **プライバシーポリシー / Privacy Policy**: https://fish-biryani.github.io/fixposure-site/privacy.html
+- **更新情報 / Release Notes**: https://fish-biryani.github.io/fixposure-site/releases.html
 
 ## お問い合わせ / Contact
 

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PresetCam - 更新情報 / Release Notes</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif;
+         max-width: 720px; margin: 0 auto; padding: 24px 20px 64px; line-height: 1.8; }
+  h1 { font-size: 1.5rem; border-bottom: 2px solid #f5b301; padding-bottom: 8px; }
+  h2 { font-size: 1.15rem; margin-top: 2em; }
+  h3 { font-size: 1rem; margin: 1.4em 0 0.2em; }
+  hr { margin: 3em 0; border: none; border-top: 1px solid #8884; }
+  ul { padding-left: 1.4em; }
+  li { margin: 0.3em 0; }
+  .lang { font-size: 0.9rem; }
+</style>
+</head>
+<body>
+
+<h1 id="releases">PresetCam 更新情報</h1>
+
+<p class="lang"><a href="#releases-en">English</a></p>
+
+<p>PresetCamの各バージョンで変わったことです。アプリのヘルプ(画面左上の「?」)の「更新情報」からも開けます。</p>
+
+<h2 id="v1-1-0">バージョン 1.1.0</h2>
+
+<h3>PresetCam Pro に月額・年額のプランを足しました。買い切りもこれまでどおり選べます</h3>
+<ul>
+  <li>PresetCam Proは、月額(自動更新のサブスクリプション、1か月)・年額(自動更新のサブスクリプション、1年)・買い切り(一度の購入。サブスクリプションではありません)のどれかで利用できます。使える機能はどれも同じです。</li>
+  <li>サブスクリプションは、期間終了の24時間以上前に解約しない限り、同じプランで自動的に更新されます。解約やプランの変更は、iPhoneの設定アプリの Apple Account &gt; サブスクリプション から行えます。価格はアプリの購入画面とApp Storeに表示されます。</li>
+  <li>買い切りを購入済みの方は、何も変わりません。これまでどおりすべての機能を使えます。</li>
+  <li>サブスクリプションを使っているときは、アプリの設定画面の PresetCam Pro の欄に、プランと次回の更新日(または終了日)が出ます。</li>
+  <li>サブスクリプションが終わると、Proの設定は無料版の値で動き、読み込んだLUTは使えなくなります。設定・撮影プロファイル・位置プリセット・読み込んだLUTは消えず、再び購読すると元どおりに使えます。</li>
+</ul>
+<p>くわしくは<a href="index.html#pro">サポートページの「PresetCam Pro」</a>をご覧ください。</p>
+
+<h3>鮮やか系の撮影プロファイル5種と、同じ名前の LUT を足しました</h3>
+<p>撮影プロファイルの一覧の先頭に入ります。どれも色を鮮やかにしますが、向いている被写体が違います。</p>
+<ul>
+  <li><strong>ディープビビッド</strong>: 鮮やかな色ほど濃く深く。晴天の風景・花・紅葉など、色の多い被写体向け</li>
+  <li><strong>ブライトビビッド</strong>: 明るいまま鮮やかに。日中のスナップや色の多い小物向け</li>
+  <li><strong>ランドスケープ</strong>: 空を深く、葉を明るい黄緑寄りに。肌・赤・黄はほとんど変えないので、人物の入った風景にも</li>
+  <li><strong>プライマリー</strong>: 赤・緑・青をはっきりと。看板・原色の服・遊具など向け。黄・橙・肌はほぼそのまま</li>
+  <li><strong>フードビビッド</strong>: 料理向け。色ごとに鮮やかさを上げ、白い皿は白いまま、暗い煮込みやソースは質感を残します</li>
+</ul>
+<p>5種の LUT は、ほかの組み込みの LUT と同じく無料で使えます(ご自身の .cube ファイルの読み込みはPresetCam Proの機能です)。</p>
+
+<h3>AIおすすめ設定が、組み込みの撮影プロファイルを LUT ごと選べるようになりました</h3>
+<p>要望に合わせて、組み込みの撮影プロファイルの中から合うものを選び、その LUT と補正を当てます。要望が無いときは、場面に合えば鮮やか系の5種から選びます。設定の「補正項目とルック・LUTも提案に含める」がオンで、LUT を選んでいないときに働きます。</p>
+
+<h3>これまでの「鮮やか(ビビッド)」は新しい5種に置き換わりました</h3>
+<p>初期値のままの「鮮やか(ビビッド)」は一覧から外れます。名前・補正の値・メモを変えていた場合は、その位置のまま残っています。ご自身で保存した撮影プロファイル、ほかの組み込みのプロファイル、並び順は変わりません。</p>
+
+<h3>アイコンを新しくしました</h3>
+
+<h3>更新情報を見られるようにしました</h3>
+<p>ヘルプ(画面左上の「?」)の一番下に「更新情報」を足しました。このページを開きます。アップデートの後の最初の起動では、新しいバージョンの要約を1度だけ表示します。</p>
+
+<h2 id="v1-0-1">バージョン 1.0.1</h2>
+<ul>
+  <li>シャッターかISOを固定したときに、露出補正が二重に効いていた問題を直しました</li>
+  <li>擬似ボケのポートレート中は、シャッター・ISO・ホワイトバランスの固定をオートとして扱います。カメラ、書き出し、保存する撮影プロファイル・位置プリセット、写真の記録、AIおすすめ設定で、この扱いがそろうようにしました</li>
+  <li>録画中は、前面/背面カメラとレンズを切り替えられないようにしました</li>
+  <li>写真から設定を読み込んだときの知らせを1つにまとめ、テキストから読み込んだときと同じ順にしました</li>
+  <li>地図で位置プリセットを削除した後も、撮影画面に提案が残ることがある問題を直しました</li>
+  <li>端末に無い LUT だけが選ばれているときに、補正前の写真が同じ写真の2枚目として保存されていた問題を直しました</li>
+  <li>補正と LUT(適用量を含む)を、アプリを終了しても残すようにしました。シャッター・ISO・露出補正・ホワイトバランスは、これまでどおり起動時はオートから始まります</li>
+</ul>
+
+<h2 id="v1-0-0">バージョン 1.0.0</h2>
+<p>最初の公開です。</p>
+<ul>
+  <li>シャッター時間 / ISO / 露出補正 / 色温度の個別ロック</li>
+  <li>擬似ボケのポートレートモード(F値・玉ボケ調整・多段ボケ)</li>
+  <li>撮影プロファイル(補正のルック)と、撮影場所ごとの設定プリセット(地図連携)</li>
+  <li>LUT(組み込みの11種と、.cube ファイルの読み込み)</li>
+  <li>撮影設定のテキスト・写真(EXIF)での書き出し / 読み込み</li>
+  <li>AIおすすめ設定(端末内AI、またはお使いの生成AIアプリへの相談)</li>
+  <li>動画撮影、静音撮影、グリッド、ヒストグラム ほか</li>
+  <li>PresetCam Pro(買い切り)</li>
+</ul>
+
+<p><a href="index.html">サポート / Support</a><br>
+<a href="privacy.html">プライバシーポリシー / Privacy Policy</a></p>
+
+<hr>
+
+<h1 id="releases-en">PresetCam Release Notes</h1>
+
+<p class="lang"><a href="#releases">日本語</a></p>
+
+<p>What changed in each version of PresetCam. You can also open this page from "Release Notes" in the app's help (the "?" at the top left of the screen).</p>
+
+<h2 id="v1-1-0-en">Version 1.1.0</h2>
+
+<h3>PresetCam Pro now offers monthly and yearly plans. The one-time purchase is still available.</h3>
+<ul>
+  <li>PresetCam Pro is available as Monthly (auto-renewable subscription, 1 month), Yearly (auto-renewable subscription, 1 year) or Lifetime (a one-time purchase, not a subscription), all with the same features.</li>
+  <li>A subscription renews automatically with the same plan unless it is canceled at least 24 hours before the end of the current period. You can cancel or change plans in the iPhone Settings app under Apple Account &gt; Subscriptions. Prices are shown on the purchase screen in the app and on the App Store.</li>
+  <li>If you already bought the lifetime upgrade, nothing changes. You can keep using every feature as before.</li>
+  <li>While you subscribe, the PresetCam Pro row in the app's settings shows your plan and the next renewal date (or the end date).</li>
+  <li>When a subscription ends, the Pro settings use their free values and imported LUTs can't be used. Your settings, capture profiles, location presets and imported LUTs are kept, and they work again when you subscribe again.</li>
+</ul>
+<p>See <a href="index.html#pro-en">"PresetCam Pro" on the support page</a> for details.</p>
+
+<h3>Added five vivid capture profiles and LUTs with the same names</h3>
+<p>They are added at the top of the capture profile list. All of them make colors more vivid, but each suits different subjects.</p>
+<ul>
+  <li><strong>Deep Vivid</strong>: vivid colors get deeper and richer. For sunny landscapes, flowers, autumn leaves and other colorful subjects</li>
+  <li><strong>Bright Vivid</strong>: vivid while staying bright. For daytime snaps and colorful objects</li>
+  <li><strong>Landscape</strong>: deepens the sky and makes foliage brighter and more yellow-green. Skin, reds and yellows are almost unchanged, so it works for landscapes with people too</li>
+  <li><strong>Primary Punch</strong>: clear reds, greens and blues. For signs, primary-colored clothes, playground equipment and the like. Yellows, oranges and skin stay almost unchanged</li>
+  <li><strong>Food Vivid</strong>: for food. Raises saturation color by color, keeps white plates white, and keeps the texture of dark stews and sauces</li>
+</ul>
+<p>The five LUTs are free to use, like the other built-in LUTs (importing your own .cube files is a PresetCam Pro feature).</p>
+
+<h3>AI suggestions can now pick a built-in capture profile, LUT included</h3>
+<p>For your request, AI suggestions pick a matching built-in capture profile and apply its LUT and adjustments. When there is no request, they pick one of the five vivid looks if the scene suits it. This works when "Include adjustments, looks and LUTs in suggestions" is on and no LUT is selected.</p>
+
+<h3>The former "Vivid" profile has been replaced by the five new ones</h3>
+<p>If "Vivid" was unchanged, it is removed from the list. If you renamed it or changed its values or note, it has been kept where it was. Capture profiles you saved yourself, the other built-in profiles and the order of the list are not changed.</p>
+
+<h3>New app icon.</h3>
+
+<h3>Release notes in the app</h3>
+<p>"Release Notes" has been added at the bottom of the help (the "?" at the top left of the screen). It opens this page. On the first launch after an update, the app shows a summary of the new version once.</p>
+
+<h2 id="v1-0-1-en">Version 1.0.1</h2>
+<ul>
+  <li>Fixed exposure compensation being applied twice when shutter speed or ISO was locked</li>
+  <li>In simulated portrait, shutter speed, ISO and white balance locks are treated as Auto. This is now consistent across the camera, export, saved capture profiles and location presets, the photo's metadata, and AI suggestions</li>
+  <li>Front/back camera and lens switching are disabled while recording</li>
+  <li>Importing settings from a photo now shows a single message, in the same order as importing from text</li>
+  <li>Fixed a suggestion that could stay on the camera screen after its location preset was deleted on the map</li>
+  <li>Fixed the unedited photo being saved as an identical second copy when only a LUT that is not on the device was selected</li>
+  <li>Adjustments and the LUT (including its amount) are now kept after the app quits. Shutter speed, ISO, exposure compensation and white balance still start from Auto at launch</li>
+</ul>
+
+<h2 id="v1-0-0-en">Version 1.0.0</h2>
+<p>The first release.</p>
+<ul>
+  <li>Independent locks for shutter speed / ISO / exposure bias / color temperature</li>
+  <li>Portrait mode with simulated bokeh (f-number, bokeh-ball tuning, multi-level blur)</li>
+  <li>Capture profiles (adjustment looks) and location-based setting presets with a map</li>
+  <li>LUTs (11 built-in, and import of .cube files)</li>
+  <li>Export / import capture settings as text or via photo EXIF</li>
+  <li>AI suggestions (on-device AI, or by asking the generative AI app you use)</li>
+  <li>Video recording, silent capture, grid, histogram, and more</li>
+  <li>PresetCam Pro (one-time purchase)</li>
+</ul>
+
+<p><a href="index.html">Support</a><br>
+<a href="privacy.html">Privacy Policy</a></p>
+
+</body>
+</html>
